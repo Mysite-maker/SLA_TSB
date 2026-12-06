@@ -1,4 +1,5 @@
 "ID";"Title";"Priority";"Requester - Requester";"Status";"Assigned To - Technician";"Category";"Locations";"Associated Elements";"Opening Date";"Last Update";"Closing Date";"Resolution Date";"SLA - SLA Time to Resolve";"Time to Resolve + Progress";"Time to resolve exceeded";""
+"19,465";"MDVR แสดงผลไม่ครบ หน้าจอค้าง ความเร็วไม่ขึ้น";"Medium";"";"New";"";"MDVR";"บึงกุ่ม";"16-7655 -";"06-12-2026 21:52";"06-12-2026 21:52";"";"";"ITS-Priority 2 (Medium)";"16-12-2026 08:30";"No";""
 "19,464";"เครื่องรูดใบขับขี่ไม่ติด";"Medium";"";"New";"";"CCTV";"บึงกุ่ม";"16-7532 -";"05-12-2026 08:50";"05-12-2026 08:50";"";"";"ITS-Priority 2 (Medium)";"16-12-2026 08:30";"No";""
 "19,463";"ลำโพงเสียงออกด้านนอก";"Medium";"";"Solved";"Akkharaphon Niamchaiyaphum";"MDVR";"รังสิต 200 ปี";"16-5852 -";"04-12-2026 17:04";"04-12-2026 17:09";"";"04-12-2026 17:09";"ITS-Priority 2 (Medium)";"15-12-2026 17:04";"No";""
 "19,461";"พิมพ์ตั๋วออกมาไม่สมบูรณ์";"Medium";"";"New";"";"P3";"แสมดำ";"16-6101 -";"04-12-2026 14:22";"04-12-2026 14:22";"";"";"ITS-Priority 2 (Medium)";"15-12-2026 14:22";"No";""
