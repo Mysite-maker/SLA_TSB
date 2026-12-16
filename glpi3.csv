@@ -1,4 +1,8 @@
 "ID";"Title";"Priority";"Requester - Requester";"Status";"Assigned To - Technician";"Category";"Locations";"Associated Elements";"Opening Date";"Last Update";"Closing Date";"Resolution Date";"SLA - SLA Time to Resolve";"Time to Resolve + Progress";"Time to resolve exceeded";""
+"19,517";"GPS ไม่จับ";"Medium";"";"New";"";"GPS";"รังสิต 200 ปี";"16-7549 -";"16-12-2026 16:32";"16-12-2026 16:32";"";"";"ITS-Priority 2 (Medium)";"25-12-2026 16:32";"No";""
+"19,516";"GPS ไม่จับ";"Medium";"";"New";"";"GPS";"รังสิต 200 ปี";"16-7410 -";"16-12-2026 16:31";"16-12-2026 16:31";"";"";"ITS-Priority 2 (Medium)";"25-12-2026 16:31";"No";""
+"19,515";"GPS ไม่จับ";"Medium";"";"New";"";"GPS";"รังสิต 200 ปี";"16-6792 -";"16-12-2026 16:30";"16-12-2026 16:30";"";"";"ITS-Priority 2 (Medium)";"25-12-2026 16:30";"No";""
+"19,514";"GPS ไม่จับ";"Medium";"";"New";"";"GPS";"รังสิต 200 ปี";"16-8680 -";"16-12-2026 16:30";"16-12-2026 16:30";"";"";"ITS-Priority 2 (Medium)";"25-12-2026 16:30";"No";""
 "19,513";"16-6406 CCTV ไม่สามารถดูได้ HDD ผิดปกติ";"Medium";"";"New";"";"CCTV";"ปากน้ำ";"16-6406 -";"16-12-2026 12:03";"16-12-2026 12:03";"";"";"ITS-Priority 2 (Medium)";"25-12-2026 12:03";"No";""
 "19,512";"MDVR ไม่ติด";"Medium";"";"New";"";"MDVR";"มีนบุรี";"16-6842 -";"15-12-2026 16:59";"15-12-2026 16:59";"";"";"ITS-Priority 2 (Medium)";"24-12-2026 16:59";"No";""
 "19,511";"MDVR";"Medium";"";"New";"";"MDVR";"บึงกุ่ม";"16-6902 -";"15-12-2026 16:25";"15-12-2026 16:25";"";"";"ITS-Priority 2 (Medium)";"24-12-2026 16:25";"No";""
